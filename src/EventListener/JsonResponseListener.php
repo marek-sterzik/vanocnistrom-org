@@ -6,7 +6,7 @@ use Exception;
 
 use Symfony\Component\HttpKernel\Event\ViewEvent;
 use Symfony\Component\HttpFoundation\Response;
-use Symfony\Component\HttpFoundation\JsonResponse;
+use App\Framework\JsonResponse;
 
 class JsonResponseListener
 {
