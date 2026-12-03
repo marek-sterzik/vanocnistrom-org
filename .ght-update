@@ -1,0 +1,4 @@
+#!/bin/bash
+if [ "$1" == "postinst" ]; then
+    exec bin/docker prod-update
+fi

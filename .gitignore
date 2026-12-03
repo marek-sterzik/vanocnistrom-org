@@ -5,6 +5,7 @@
 /public/css/xterm.css
 /public/css/highlight.css
 /docker-compose-prod.yml
+/.ght.log
 
 #assets
 /public/assets-v*
